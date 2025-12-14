@@ -1,0 +1,4 @@
+transformers
+optimum[onnxruntime-gpu]
+datasets
+scikit-learn
